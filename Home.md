@@ -1,1 +1,2 @@
-Welcome to the Trading-Verifier-Docs wiki!
+# Trading Verifier Wiki
+**[View frequently asked questions](../faq)**
