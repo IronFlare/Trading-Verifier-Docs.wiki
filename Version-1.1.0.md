@@ -1,5 +1,5 @@
 ## Added
-* Requests are now cached. Multiple requests about the same profile made in quick succession will use saved data instead of pestering the server again.
+* Requests are now cached. Multiple requests about the same profile made in quick succession will use saved data instead of repeatedly pestering the server.
 * Internationalization is now supported. If you'd like to help translate the extension into your native language, please message me on Discord at **@IronFlare#7665**.
 * People in your friend invites list are now automatically checked on the invites page. An icon next to their name indicates the result.
 * The status of a profile is now displayed as an icon in the toolbar when in that tab, replacing the logo that usually appears.
