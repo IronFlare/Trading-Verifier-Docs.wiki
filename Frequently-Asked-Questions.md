@@ -7,7 +7,7 @@ Each time you visit a Steam profile, the extension connects to RLTracker's scamm
 ### Where can I download it?
 You can download the extension for Google Chrome by [clicking here](https://chrome.google.com/webstore/detail/trading-verifier/nbfjdkcannmjnimkhbncagpbbojjhlhf).
 
-### Does this let you steal my password?
+### Can you see my password?
 Absolutely no sensitive information is ever accessed by this extension.
 
 ### What does "read and change all your data" mean?
