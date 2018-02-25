@@ -1,1 +1,1 @@
-[Home](https://github.com/IronFlare/Trading-Verifier-Docs/wiki/) | [FAQ](https://github.com/IronFlare/Trading-Verifier-Docs/wiki/Frequently-Asked-Questions) | [Changelogs](https://github.com/IronFlare/Trading-Verifier-Docs/wiki/Version-1.1.0)
+#### [Home](https://github.com/IronFlare/Trading-Verifier-Docs/wiki/) | [FAQ](https://github.com/IronFlare/Trading-Verifier-Docs/wiki/Frequently-Asked-Questions) | [Changelogs](https://github.com/IronFlare/Trading-Verifier-Docs/wiki/Version-1.1.0)
