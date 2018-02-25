@@ -1,6 +1,6 @@
 Chrome requires extensions to declare what they intend to do ahead of time in the form of permissions. Based on the permissions each extension asks for, Chrome grants and restricts its access to certain functions in the browser. When an extension requests some [specific, broad permissions](https://developer.chrome.com/extensions/permission_warnings#warnings), Chrome will ask the user to confirm those permissions before installing. Below is a complete list of the permissions this extension uses and explanations of what it uses them for.
 
-Not all of these permissions were shown to you when you installed the extension. Chrome only asks you to approve permissions that modify site data or communicate with external devices.
+Not all of these permissions were shown to you when you installed the extension. Chrome only asks you to approve permissions that could be harmful in the wrong hands, like those that modify site data, read your browsing history, or communicate with external devices.
 
 ### Read and change your data on all steamcommunity.com sites
 This gives the extension access to the contents of profile pages so it can retrieve the user's information and display query results in the sidebar.
