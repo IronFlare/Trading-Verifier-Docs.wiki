@@ -17,6 +17,5 @@
 * Remove request for permission to modify site data on RLTracker.pro, as contacting the database is done server-side.
 
 ## Comments
-If you like this extension, please [rate it in the Chrome Web Store](https://chrome.google.com/webstore/detail/trading-verifier/nbfjdkcannmjnimkhbncagpbbojjhlhf/reviews) and share it with other traders.
-
+If you like this extension, please [rate it in the Chrome Web Store](https://chrome.google.com/webstore/detail/trading-verifier/nbfjdkcannmjnimkhbncagpbbojjhlhf/reviews) and share it with other traders.  
 Thank you so much for your support, and trade safely!
