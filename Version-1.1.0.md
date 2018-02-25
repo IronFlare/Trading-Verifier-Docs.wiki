@@ -3,7 +3,7 @@
 * Internationalization is now supported. If you'd like to help translate the extension into your native language, please message me on Discord at **@IronFlare#7665**.
 * People in your friend invites list are now automatically checked on the invites page. An icon next to their name indicates the result.
 * The status of a profile is now displayed as an icon in the toolbar when in that tab, replacing the logo that usually appears.
-* Updates to the extension will now display a notification in the bottom right of the screen which links to the most recent changelog within this repository.
+* Updates to the extension will now display a notification in the bottom right corner of the screen which links to the most recent changelog within this repository.
 
 ## Changed
 * The extension has been fully rewritten to streamline code and eliminate dependencies.
