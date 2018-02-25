@@ -14,7 +14,7 @@
 ## Removed
 * The jQuery library has been removed. The rewrite runs on vanilla, ES6 Javascript. 🏃💨
 * Removed Trade Central and RLTracker icons from the embed header, as they were unnecessary and no one clicked on them.
-* Remove request for permission to modify site data on RLTracker.pro, as contacting the database is done server-side.
+* Removed request for permission to modify site data on RLTracker.pro, as contacting the database is done server-side.
 
 ## Comments
 If you like this extension, please [rate it in the Chrome Web Store](https://chrome.google.com/webstore/detail/trading-verifier/nbfjdkcannmjnimkhbncagpbbojjhlhf/reviews) and share it with other traders.  
