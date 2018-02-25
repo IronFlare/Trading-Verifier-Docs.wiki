@@ -1,0 +1,21 @@
+Chrome requires extensions to declare which permissions they need ahead of time. When an extension requests specific, broad permissions, Chrome asks the user to confirm those permissions before installing. Below is a complete list of the permissions this extension uses.
+
+Not all of these permissions were shown to you when you installed the extension. Chrome only asks you to approve permissions that modify site data or communicate with external devices.
+
+### Read and change your data on all steamcommunity.com sites
+This gives the extension access to the contents of profile pages so it can retrieve the user's information and display query results in the sidebar.
+
+### Read and change your data on rlt.glitch.me
+This allows the extension to send a request to the gateway server (also called the *request server*) without being subject to [CORS restrictions](https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS).
+
+### Storage
+This allows the extension to save the results of searches you've made. If you visit the same profile multiples times in a short period, the extension will retrieve the saved search results instead of bothering the server for the same data.
+
+### Alarms
+This allows the extension to regularly clear old search results that have been saved. For example, if you visited a profile last Tuesday, the data might have changed since then (i.e., if they were added as a scammer). To avoid displaying incorrect and outdated information, we erase saved results on a daily basis.
+
+### Notifications
+This allows the extension to display a notification with information about updates and changes.
+
+### Windows
+This allows the extension to open changelogs in a new browser tab when you click on a notification.
