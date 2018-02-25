@@ -7,7 +7,7 @@
 
 ## Changed
 * The extension has been fully rewritten to streamline code and eliminate dependencies.
-* Redundant embed structures have been replaced with custom HTML elements, which is easier to both read and write.
+* Redundant embed structures have been replaced with custom HTML elements, which are easier to both read and write.
 * Embeds now use CSS grid to display content instead of relative positioning, which was prone to bugs.
 * Improved gateway server efficiency which should reduce gateway errors.
 
