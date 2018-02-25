@@ -16,6 +16,3 @@ This allows the extension to regularly clear old search results that have been s
 
 ### Notifications
 This allows the extension to display a notification with information about updates and changes.
-
-### Tabs
-This allows the extension to open changelogs in a new browser tab when you click on a notification.
