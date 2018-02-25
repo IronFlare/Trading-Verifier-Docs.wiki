@@ -1,2 +1,2 @@
 # Trading Verifier Wiki
-**[View frequently asked questions](../Frequently-Asked-Questions)**
+**[View frequently asked questions](./Frequently-Asked-Questions)**
