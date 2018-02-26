@@ -10,5 +10,5 @@ You can download the extension for Google Chrome by [clicking here](https://chro
 ### Can you see my password?
 No. Absolutely no sensitive information is ever accessed by this extension.
 
-### What does "read and change all your data" mean?
+### What does "read and change your data" mean?
 This permission gives the extension access to the contents of profile pages so it can retrieve the user's information and display query results in the sidebar. [View all the permissions we use](./Permissions-Explained).
