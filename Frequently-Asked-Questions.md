@@ -2,7 +2,7 @@
 Trading Verifier is a browser extension that makes player-to-player trading a safer, easier experience.
 
 ### What does it do?
-Each time you visit a Steam profile, the extension connects to RLTracker's scammer database and searches for reports of that profile. It returns what it finds to your browser and displays it in the right-hand column of the page.
+Each time you visit a Steam profile, the extension connects to RLTracker's scammer database and searches for reports about that profile. It returns what it finds to your browser and displays it in the right-hand column of the page.
 
 ### Where can I download it?
 You can download the extension for Google Chrome by [clicking here](https://chrome.google.com/webstore/detail/trading-verifier/nbfjdkcannmjnimkhbncagpbbojjhlhf).
@@ -17,4 +17,4 @@ This permission gives the extension access to the contents of profile pages so i
 Thanks for your help! Please [create a new issue](../../issues/new/) describing the situation.
 
 ### My question isn't answered here!
-Create a new issue describing the problem and we'll get it sorted out! 🙂
+[Create a new issue](../../issues/new/) with your question and we'll get it sorted out! 🙂
