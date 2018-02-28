@@ -1,4 +1,4 @@
-The most recent update to Trading Verifier added the permission "Display notifications". Chrome automatically disables extensions if an update asks for new permissions. To re-enable it:
+The most recent update to Trading Verifier added the permission "Display notifications". Chrome automatically disables extensions if an update asks for new permissions. To re-enable it, follow these steps:
 
 ***
 
