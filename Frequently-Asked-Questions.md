@@ -14,7 +14,7 @@ No. Absolutely no sensitive information is ever accessed by this extension.
 This permission gives the extension access to the contents of profile pages so it can retrieve the user's information and display query results in the sidebar. [View all the permissions we use](./Permissions-Explained).
 
 ### I've found a bug or have an idea for a feature. How can I help?
-Thanks for your help! Please [create a new issue](../../issues/new/) describing the situation.
+Thanks for your help! Please [create a new issue](./../issues/new/) describing the situation.
 
 ### My question isn't answered here!
-[Create a new issue](../../issues/new/) with your question and we'll get it sorted out! 🙂
+[Create a new issue](./../issues/new/) with your question and we'll get it sorted out! 🙂
