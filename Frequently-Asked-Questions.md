@@ -1,5 +1,5 @@
 ### What is it?
-Trading Verifier is a browser extension that makes player-to-player trading a safer, easier experience.
+Trading Verifier is a browser extension that makes player-to-player trading safer and easier.
 
 ### What does it do?
 Each time you visit a Steam profile, the extension connects to RLTracker's scammer database and searches for reports about that profile. It returns what it finds to your browser and displays it in the right-hand column of the page.
