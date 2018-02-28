@@ -12,7 +12,7 @@ This allows the extension to send a request to the gateway server (also called t
 This allows the extension to save the results of queries you've made. If you visit the same profile multiples times in a short period, the extension will retrieve the saved search results instead of repeatedly bothering the server for the same data.
 
 ### Alarms
-This allows the extension to regularly clear old query results that have been saved. For example, if you visited a profile last Tuesday, the data might have changed since then (i.e., if they were added as a scammer). To avoid displaying incorrect and outdated information, saved results are erased at minimum every few hours.
+This allows the extension to regularly clear old query results that have been saved. For example, if you visited a profile last Tuesday, the data might have changed since then (i.e., if they were added as a scammer). To avoid displaying incorrect and outdated information, saved results are erased every few hours at maximum.
 
 ### Notifications
 This allows the extension to display a notification with information about updates and changes.
