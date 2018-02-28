@@ -1,7 +1,8 @@
 ## Added
 * Requests are now cached. Multiple requests about the same profile made in quick succession will use saved data instead of repeatedly pestering the server. Saved data is cleared every 15 minutes for clean profiles, and every few hours for suspicious and convicted profiles.
 * Internationalization (or _i18n_) is now supported. If you'd like to help translate the extension into your native language, please message me on Discord at **@IronFlare#7665**.
-* As part of the rollout of i18n, the extension has a shiny new French translation! If your browser's language is set to French, the extension will switch over automatically. <sub><sup>Thanks to Mash for proofreading my translations!</sup></sub>
+* As part of the rollout of i18n, the extension has a shiny new French translation! If your browser's language is set to French, the extension will switch over automatically.  
+<sub><sup>Thanks to Mash for proofreading my translations!</sup></sub>
 * People in your friend invites list are now automatically checked on the invites page. An icon next to their name indicates the result.
 * The status of the profile is now displayed as an icon in the toolbar, replacing the logo that usually appears.
 * The SteamID64 for the profile now displays in the bottom righthand corner of the embed.
