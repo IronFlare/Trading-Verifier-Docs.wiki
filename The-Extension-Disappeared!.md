@@ -10,6 +10,6 @@ The most recent update to Trading Verifier added the permission "Display notific
 
 ***
 
-[Learn more about how we use permissions](../Permissions-Explained)
+[Learn more about how we use permissions](./Permissions-Explained)
 
 Now get back to trading! ❤️
