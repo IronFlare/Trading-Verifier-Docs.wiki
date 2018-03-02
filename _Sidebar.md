@@ -1,4 +1,4 @@
-### [Home](https://github.com/IronFlare/Trading-Verifier-Docs/wiki/)
+#### [Home](https://github.com/IronFlare/Trading-Verifier-Docs/wiki/)
 
 **[Frequently Asked Questions](https://github.com/IronFlare/Trading-Verifier-Docs/wiki/Frequently-Asked-Questions)**  
 **[Permissions Explained](https://github.com/IronFlare/Trading-Verifier-Docs/wiki/Permissions-Explained)**  
