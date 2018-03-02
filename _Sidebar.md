@@ -7,5 +7,4 @@
 **[RLTracker API Error](https://github.com/IronFlare/Trading-Verifier-Docs/wiki/RLTracker-API-Error)**  
 **[The Extension Disappeared!](https://github.com/IronFlare/Trading-Verifier-Docs/wiki/The-Extension-Disappeared!)**
 
-**[Version 1.1.1](https://github.com/IronFlare/Trading-Verifier-Docs/wiki/Version-1.1.1)**  
-**[Version 1.1.0](https://github.com/IronFlare/Trading-Verifier-Docs/wiki/Version-1.1.0)**
+**[Changelogs](https://github.com/IronFlare/Trading-Verifier-Docs/wiki/Changelog-List)**  
